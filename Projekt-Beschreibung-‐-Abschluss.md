@@ -11,5 +11,5 @@ In erster Linie soll man mit diesem Projekt leicht Aufgaben zum Üben von Nullst
 5. Um eine neue Aufgabe zu erhalten, klicken Sie auf den "Nochmal"-Knopf um das Programm erneut zu starten. Dabei müssen die Schritte 1-4 wiederholen. 
 
 # Probleme aufgrund der Zufälligkeit 
-Durch die Zufallsgenerierung der Funktion kann es dazu kommen, dass sehr unschöne Brüche als Koeffizienten entstehen. Diese machen es Anfängern fast unmöglich die Nullstellen vernünftig zu berechnen. In solchen Fällen sollte man eine neue Aufgabe generieren.
-Zudem passiert es bei Aufgaben der Grade 3-5 häufig dazu, dass die Nullstellen nur schwer im Graphen der Funktion zu erkennen sind. Wir empfehlen die in Frage kommenden Stellen mit Hilfe der Zoom-Funktion von Scott-Plot zu vergrößern. 
+Durch die Zufallsgenerierung der Funktion kann es dazu kommen, dass sehr unschöne Brüche als Koeffizienten entstehen. Diese machen es Anfängern fast unmöglich die Nullstellen vernünftig zu berechnen. In solchen Fällen sollte man eine neue Aufgabe generieren.  
+Zudem passiert es bei Aufgaben der Grade 3-5 häufig, dass die Nullstellen nur schwer im Graphen der Funktion zu erkennen sind. Wir empfehlen die in Frage kommenden Stellen mit Hilfe der Zoom-Funktion von Scott-Plot zu vergrößern. 
