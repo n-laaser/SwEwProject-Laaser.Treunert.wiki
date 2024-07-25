@@ -2,7 +2,10 @@
 In erster Linie soll man mit diesem Projekt leicht Aufgaben zum Üben von Nullstellenberechnung generieren können. Es soll dadurch vor allem jüngeren Schülern dabei helfen Aufgaben dieser Art schnell und einfach zu üben. Sie kann aber ebenfalls von Lehrenden verwendet werden, um Übungsaufgaben mit weniger Aufwand vorzubereiten. 
 
 # Herunterladen des Projekts
----
+1. Gehen Sie zu den Releases des Repository und laden Sie die Datei "NullstellenBerechnung.zip" herunter
+2. Entpacken Sie diese auf Ihrem Gerät 
+3. Starten Sie die "Graph Plotting" Anwendung  
+
 # Wie es zu verwenden ist
 1. Angeben des gewünschten Funktionsgrades bzw. der Anzahl an Nullstellen und ob diese rationale Nullstellen beinhalten sollen. Ersteres geschieht mittels Combobox, Zweiteres durch eine Checkbox.
 2. Klicken Sie nun auf "Funktion Laden" und ihre Funktion zu generieren. 
